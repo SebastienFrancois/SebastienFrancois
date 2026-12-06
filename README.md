@@ -5,8 +5,6 @@
 ## 🍷🧀 French developper 
 
 <p align="center">
- <a href="https://www.linkedin.com/in/sebastienfrancois-web/" target="_blank" rel="noopener noreferrer"> <img src="https://content.linkedin.com/content/dam/me/business/en-us/amp/brand-site/v2/bg/LI-Bug.svg.original.svg" alt="linkedin" height="40" style="vertical-align:top; margin:4px"></a>
- <a href="mailto:sebastien@paralelo40studio.com"> <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Gmail_Icon_%282013-2020%29.svg/1280px-Gmail_Icon_%282013-2020%29.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20220204194709" alt="gmail" height="40" style="vertical-align:top; margin:4px"></a>
 <a href="https://www.paralelo40studio.com" target="_blank" rel="noopener noreferrer"> <img src="https://www.paralelo40studio.com/icon.png" alt="personal website" height="40" style="vertical-align:top; margin:4px"></a>
 </p>
 
